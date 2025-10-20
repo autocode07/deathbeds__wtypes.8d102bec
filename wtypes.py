@@ -837,7 +837,7 @@ class _ListSchema(_SchemaMeta):
     __rlt__ = __rle__ = __ge__ = __gt__
 
 
-class List(Trait, list, metaclass=_ListSchema):
+class List(list, metaclass=_ListSchema):
     """List type
     
     
