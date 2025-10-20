@@ -190,10 +190,7 @@ jsonschema.ValidationError
         )
 
     def __instancecheck__(cls, object):
-        try:
-            return cls.validate(object) or True
-        except:
-            return False
+        pass
 
 
 class _ConstType(_SchemaMeta):
