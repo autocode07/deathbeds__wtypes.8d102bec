@@ -912,13 +912,6 @@ Tuple
         self._verify_item(object, id)
         super().extend(object)
 
-    def pop(self, index=-1, default=None):
-        value = super().pop(index, default)
-        try:
-            type(self).validate(self)
-        except ValidationError:
-            self.insert(index, value)
-
 
 class Unique(List, uniqueItems=True):
     """Unique list type
