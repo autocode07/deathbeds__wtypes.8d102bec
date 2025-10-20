@@ -143,9 +143,7 @@ type
         """The Not version of a type."""
         return Not[cls]
 
-    def __pos__(cls):
-        """The type."""
-        return cls
+    # Unable to implement without the actual file contents
 
     def __add__(cls, object):
         """Add types together"""
