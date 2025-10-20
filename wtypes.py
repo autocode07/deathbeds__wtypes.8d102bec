@@ -222,7 +222,7 @@ class _ContainerType(_ConstType):
         if isinstance(object, dict):
             object = {**cls._schema.get(schema_key, {}), **schema}
         if isinstance(object, tuple):
-            object = cls._schema.get(schema_key, []) + schema
+            object = schema + cls._schema.get(schema_key, [])
         return cls + Trait.create(schema_key, **{schema_key: schema})
 
 
