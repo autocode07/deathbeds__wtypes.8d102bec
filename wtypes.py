@@ -90,11 +90,11 @@ _type
     _type = "http://json-schema.org/draft-07/schema#/properties/"
 
     def _merge_annotations(cls):
-        """Merge annotations from the module resolution order."""
         if not hasattr(cls, "__annotations__"):
             cls.__annotations__ = {}
         for module in reversed(type(cls).__mro__):
             cls.__annotations__.update(getattr(module, "__annotations__", {}))
+        """Merge annotations from the module resolution order."""
 
     def _merge_schema(cls):
         """Merge schema from the module resolution order."""
