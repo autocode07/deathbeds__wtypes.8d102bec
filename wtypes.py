@@ -93,8 +93,6 @@ _type
         """Merge annotations from the module resolution order."""
         if not hasattr(cls, "__annotations__"):
             cls.__annotations__ = {}
-        for module in reversed(type(cls).__mro__):
-            cls.__annotations__.update(getattr(module, "__annotations__", {}))
 
     def _merge_schema(cls):
         """Merge schema from the module resolution order."""
