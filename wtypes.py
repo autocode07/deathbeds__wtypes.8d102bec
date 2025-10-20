@@ -141,7 +141,7 @@ type
 
     def __neg__(cls):
         """The Not version of a type."""
-        return Not[cls]
+        return Not(cls)
 
     def __pos__(cls):
         """The type."""
